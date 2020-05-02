@@ -23,4 +23,4 @@ Here at 1Link Interactive we practice a high standard of ethical business conduc
     * The safety of our customers is important to us. We will not collect any data without consent. We will only keep data for as long as it is relevant for. When the data collected isn’t needed we will properly dispose of the data.
 
 
-**Board**
+**B. Board**
