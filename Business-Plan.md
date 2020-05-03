@@ -41,10 +41,11 @@ Carl is an undergraduate student at California State University East Bay studyin
 
 **Brandon Vo**
 
-
+Brandon is a returning undergraduate computer science major student at CalState East Bay. He has coding experience as he is working full time currently as an Application Developer and has worked in programming languages such as Java, C# , .Net, and also Python. His profession deals with building web, mobile, and desktop applications along with web interfaces and SQL for reporting and data management using Business Objects and Microsoft Server Management. He is also familiar with Cisco Citrix and Microsoft suites as he is certified in the use of Microsoft Azure development projects.
 
 **Albert Lam**
 
+Albert is an undergraduate computer science major student at California State University East Bay. He has coding experience with several programming languages including C++ and python. He also has experience working in team environments and making sure that everyone is synchronized. His strengths revolve around cooperation which enables all members to coordinate and work off of each other in order to accomplish a goal. Albert has worked with graphics and display technology which will assist in 1Link Interactive’s improvement upon virtual reality technology.
 
 **E.Strategy**
 
