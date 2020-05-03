@@ -10,6 +10,10 @@
 
 **B.Motivation**
 
+**Love:** We love our customers, as we want to provide them with the best product we can. We value and appreciate any sorts of feedback as it will improve our product. This will create a growing atmosphere within our company. Having more than one person using VR will make our customers VR experience better, which was the goal.
+
+**Fear:** Our greatest fear is failure to provide great customer service. We prioritise our customers, we want to fulfill any needs that our customers have. No matter what the situation is, our customers will come out pleased. We will work with our customers and together we will come out with a solution where we are both content.
+
 
 **C.Summary**
 
