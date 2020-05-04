@@ -1,5 +1,7 @@
 **A.Core Values**
+We want to be thought of as a company that is customer friendly where we prioritise our customer to make them happy. We also want to be known as an engaging company by engaging with customer feedback as we value it. 
 
+Here are some key values that resemble our company:
 1. **Customer commitment:** We develop relationships that make a positive difference in our customers lives.
 2. **Quality:** We provide outstanding products and unsurpassed service that, together, deliver premium value to our customers. 
 3. **Integrity:** We uphold the highest standards of integrity in all of our actions.
