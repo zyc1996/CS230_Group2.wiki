@@ -1,4 +1,5 @@
 **A.Core Values**
+
 We want to be thought of as a company that is customer friendly where we prioritise our customer to make them happy. We also want to be known as an engaging company by engaging with customer feedback as we value it. 
 
 Here are some key values that resemble our company:
